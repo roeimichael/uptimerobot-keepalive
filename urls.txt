@@ -1,0 +1,2 @@
+# Keep-alive targets. One URL per line. Lines starting with # are ignored.
+https://israelle.onrender.com/api/today
