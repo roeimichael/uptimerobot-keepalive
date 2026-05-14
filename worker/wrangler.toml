@@ -1,0 +1,11 @@
+name = "keepalive-pinger"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+
+# Cron fires reliably on CF, unlike GitHub Actions schedule.
+# */5 = every 5 min, well under Render's 15min spindown.
+[triggers]
+crons = ["*/5 * * * *"]
+
+[observability]
+enabled = true
